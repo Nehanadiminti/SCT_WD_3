@@ -1,0 +1,134 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 20px;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: 
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1470&q=80') no-repeat center center fixed;
+  background-size: cover;
+  position: relative;
+  color: white;
+}
+
+#quiz-title {
+  position: fixed;
+  top: 0;
+  left: 0;
+  font-size: 3.6rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  padding: 10px 20px; 
+  background: rgba(255, 255, 255, 0.15);
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+  border-radius: 0 0 12px 0;
+  letter-spacing: 3px;
+  user-select: none;
+  color: #ffeb3b;
+  text-shadow: 0 0 8px #ffd600, 0 0 12px #fbc02d;
+  z-index: 1000;
+}
+
+.quiz-container {
+  background-color: rgba(255, 255, 255, 0.95);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  max-width: 600px;
+  transition: transform 0.3s ease;
+  animation: fadeIn 0.6s ease-in-out;
+  color: #333;
+}
+
+#question {
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+#options {
+  margin-bottom: 20px;
+}
+
+.option {
+  background: #f1f5f9;
+  padding: 12px 15px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.25s ease, transform 0.15s ease;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 2px solid transparent;
+}
+
+.option:hover {
+  background-color: #e2e8f0;
+  transform: translateY(-2px);
+  border-color: #60a5fa;
+}
+
+.option input[type="radio"] {
+  accent-color: #3b82f6;
+  transform: scale(1.2);
+}
+
+#fill-answer {
+  width: 100%;
+  padding: 12px;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 1.5px solid #ccc;
+  transition: border 0.3s ease;
+}
+
+#fill-answer:focus {
+  outline: none;
+  border-color: #3b82f6;
+}
+
+#submit-button {
+  background: #3b82f6;
+  color: white;
+  padding: 12px 25px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+  width: 100%;
+}
+
+#submit-button:hover:not(:disabled) {
+  background: #2563eb;
+  transform: translateY(-1px);
+}
+
+#submit-button:disabled {
+  background-color: #93c5fd;
+  cursor: not-allowed;
+}
+
+#result {
+  margin-top: 20px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  min-height: 30px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
